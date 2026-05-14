@@ -1,13 +1,9 @@
 # 📚 BarKeeper Wiki
 
----
-
 - [🏠 Home](Home)
 
----
-
 - [✅ Best Practices](Best-Practices)
-  - [🚗 Commute Home](Commute Home — Feed Resource)
+  - [🚗 Commute Home](CommuteHome-FeedResource)
 
 ---
 
