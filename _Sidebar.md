@@ -3,6 +3,7 @@
 - [🏠 Home](Home)
 - [✅ Best Practices](Best-Practices)
   - [🚗 Commute Home](CommuteHome-FeedResource)
+  - [ Switch Git Profile](SwitchGitProfile-AlternatorResource)
 
 ---
 
