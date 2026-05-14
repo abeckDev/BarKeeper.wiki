@@ -7,8 +7,7 @@
 ---
 
 - [✅ Best Practices](Best-Practices)
-  - [🚗 Commute Home](Commute-Home-BarKeeper-Feed-Resource)
-  - [🐳 Docker Container](Docker-Container)
+  - [🚗 Commute Home](Commute Home — Feed Resource)
 
 ---
 
